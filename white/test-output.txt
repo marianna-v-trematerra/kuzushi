@@ -1,0 +1,12 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.7, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\1175815\Documents\repos\kuzushi\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\1175815\Documents\repos\kuzushi
+collecting ... collected 4 items
+
+white/test_nutrition.py::test_meal_matches_hand_calculation[meal1] PASSED [ 25%]
+white/test_nutrition.py::test_meal_matches_hand_calculation[meal2] PASSED [ 50%]
+white/test_nutrition.py::test_meal_matches_hand_calculation[meal3] PASSED [ 75%]
+white/test_nutrition.py::test_unknown_cod_is_reported_not_zero PASSED    [100%]
+
+============================== 4 passed in 1.41s ==============================

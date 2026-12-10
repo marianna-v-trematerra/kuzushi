@@ -25,3 +25,27 @@ Output, in this exact format:
    carbs_g, fat_g, cost_eur_per_portion
 3. A shopping list (non-staples only), with total quantity for the week
    and estimated price in €, and the estimated weekly total.
+
+## Prompts to the coding agent
+
+### 1. Ground-truth nutrition script (2026-12-10)
+In white/, write a Python script that reads white/data/insa_tca.xlsx
+(sheet "INSA - BDCA_v 7.1 - 2026", header on row 2) and, given a list of
+(Cod, grams) for one portion, returns kcal, protein, carbohydrate and fat
+per portion: value per 100 g × grams / 100, summed. Use the columns
+"Energia [kcal]", "Proteínas [g]", "Hidratos de carbono [g]", "Lípidos [g]".
+If a Cod isn't found or a value is missing, report it clearly; never
+treat it as 0.
+
+Add a pytest test with these three meals, computed by hand. Allow
+±1 kcal and ±0.2 g for rounding:
+- Meal 1: (11,150),(402,75),(550,150),(395,10),(8,5)
+  → 564 kcal, 46.5 g protein, 61.4 g HC, 13.3 g fat
+- Meal 2: (966,180),(585,200),(600,100),(597,50),(395,10)
+  → 454 kcal, 37.7 g protein, 44.4 g HC, 12.6 g fat
+- Meal 3: (537,70),(597,60),(600,80),(612,80),(615,100),(83,55),(395,10)
+  → 468 kcal, 27.7 g protein, 44.2 g HC, 16.9 g fat
+
+Write a README with the one command to run the tests and this line:
+"Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de
+Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026."
