@@ -8,6 +8,7 @@
 | 2026-12-10 | 11:10 | 12:30 | 1h20 | Picked 3 test meals, computed them by hand from INSA table; agent wrote nutrition.py + test_nutrition.py; 4/4 tests pass (commit <hash>) |
 | 2026-12-10 | 12:45 | 14:00 | 1h15 | NN4: wrote 10 questions + true answers, fixed Q9/Q10, ran Opus/Sonnet/Haiku 5.5 + Sonnet rerun, marked results; ran planner brief 3× (Sonnet 5.5); mapped run-1 ingredients to INSA Cods |
 | 2026-12-10 | 14:25 | 15:25 | 1 | compare.py run (4/56 nutrition fails); looked up 24 Continente prices (13 fails, budget €50.93 ✓); self-check (O6: 0/15 caught, 3 internal errors); limits log to 20; drafted NN4 differences.md |
+| 2026-12-10 | 15:30 | 16:30 | 1 | O1 brief check (check_brief.py, all pass); wrote explanation.md (6 sections, ~650 words); recorded explanation + repeat-back |
 
 **Total so far:** 5:35 h (floor: 10 h)
 
