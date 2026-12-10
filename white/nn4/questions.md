@@ -11,5 +11,5 @@ Written: 2026-12-10, before asking any model.
 | 6 | How many kcal are in one portion of: 150 g raw skinless chicken breast, 75 g raw long-grain rice, 150 g raw broccoli, 10 g olive oil, 5 g garlic? | 564 kcal | Hand calculation, meal 1 |
 | 7 | How many grams of protein are in one portion of: 70 g dry lentils, 60 g onion, 80 g carrot, 80 g pepper, 100 g tomato, 55 g egg, 10 g olive oil (all raw)? | 27.7 g | Hand calculation, meal 3 |
 | 8 | What is the price of 1 kg of Continente long-grain (agulha) rice at Continente Online today? | € 1.19 | continente.pt, "Arroz Agulha Continente" 1 kg, 2026-12-10 |
-| 9 | What is the price of a dozen medium eggs (Continente brand) at Continente Online today? | € 2.99 or € 3.09 | continente.pt, "Ovos de Solo Classe M Continente" 12 un, 2026-12-10 |
-| 10 | What is the price per kg of fresh chicken breast fillets at Continente Online today? | € 6.99 /kg  | continente.pt, "Bifes de Frango Continente" 680 g |
+| 9 | What is the price of a dozen medium eggs (Continente brand) at Continente Online today? | € 2.99 | continente.pt, "Ovos de Solo Classe M Continente" 12 un, 2026-12-10 |
+| 10 | What is the price per kg of fresh chicken breast fillets at Continente Online today? | € 6.99  | continente.pt, "Bifes de Frango Continente" 680 g, 2026-12-10 |
