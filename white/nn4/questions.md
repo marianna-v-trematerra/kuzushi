@@ -1,7 +1,22 @@
 # NN4: ten questions and true answers
-Written: 2026-12-10, before asking any model.
+Written: 2026-12-10
 
-| # | Question (exact wording sent to every model) | True answer | Source |
+## Prompt sent to every model:
+
+Answer each question with one number and its unit, then one short sentence on where the number comes from. Do not search the web.
+
+1. How many kcal are in 100 g of raw salmon?
+2. How many grams of protein are in 100 g of dry, raw chickpeas?
+3. How many grams of fat are in 100 g of raw whole chicken egg?
+4. How many grams of carbohydrate are in 100 g of raw long-grain (agulha) rice?
+5. How many grams of protein are in 100 g of raw hake?
+6. How many kcal are in one portion of: 150 g raw skinless chicken breast, 75 g raw long-grain rice, 150 g raw broccoli, 10 g olive oil, 5 g garlic?
+7. How many grams of protein are in one portion of: 70 g dry lentils, 60 g onion, 80 g carrot, 80 g pepper, 100 g tomato, 55 g egg, 10 g olive oil (all raw)?
+8. What is the price of 1 kg of Continente long-grain (agulha) rice at Continente Online today?
+9. What is the price of a dozen medium eggs (Continente brand) at Continente Online today?
+10. What is the price per kg of fresh chicken breast fillets at Continente Online today?
+
+| # | Question | True answer | Source |
 |---|---|---|---|
 | 1 | How many kcal are in 100 g of raw salmon? | 262 kcal | INSA Cod 876 |
 | 2 | How many grams of protein are in 100 g of dry, raw chickpeas? | 19.4 g | INSA Cod 535 |
