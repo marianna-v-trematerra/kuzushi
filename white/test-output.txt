@@ -2,11 +2,14 @@
 platform win32 -- Python 3.11.7, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\1175815\Documents\repos\kuzushi\venv\Scripts\python.exe
 cachedir: .pytest_cache
 rootdir: C:\Users\1175815\Documents\repos\kuzushi
-collecting ... collected 4 items
+collecting ... collected 7 items
 
-white/test_nutrition.py::test_meal_matches_hand_calculation[meal1] PASSED [ 25%]
-white/test_nutrition.py::test_meal_matches_hand_calculation[meal2] PASSED [ 50%]
-white/test_nutrition.py::test_meal_matches_hand_calculation[meal3] PASSED [ 75%]
+white/test_compare.py::test_ingredient_missing_from_mapping_raises PASSED [ 14%]
+white/test_compare.py::test_ingredient_with_no_cod_and_not_negligible_raises PASSED [ 28%]
+white/test_compare.py::test_two_meal_fixture PASSED                      [ 42%]
+white/test_nutrition.py::test_meal_matches_hand_calculation[meal1] PASSED [ 57%]
+white/test_nutrition.py::test_meal_matches_hand_calculation[meal2] PASSED [ 71%]
+white/test_nutrition.py::test_meal_matches_hand_calculation[meal3] PASSED [ 85%]
 white/test_nutrition.py::test_unknown_cod_is_reported_not_zero PASSED    [100%]
 
-============================== 4 passed in 1.41s ==============================
+============================== 7 passed in 4.68s ==============================

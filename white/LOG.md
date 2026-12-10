@@ -7,8 +7,9 @@
 | 2026-12-10 | 10:00 | 11:00 | 1 | Wrote BRIEF.md with tutor: €60 budget (staples excluded), 1 h hands-on max, ≤4 pasta/rice meals, dislikes, CSV output format; committed |
 | 2026-12-10 | 11:10 | 12:30 | 1h20 | Picked 3 test meals, computed them by hand from INSA table; agent wrote nutrition.py + test_nutrition.py; 4/4 tests pass (commit <hash>) |
 | 2026-12-10 | 12:45 | 14:00 | 1h15 | NN4: wrote 10 questions + true answers, fixed Q9/Q10, ran Opus/Sonnet/Haiku 5.5 + Sonnet rerun, marked results; ran planner brief 3× (Sonnet 5.5); mapped run-1 ingredients to INSA Cods |
+| 2026-12-10 | 14:25 | 15:25 | 1 | compare.py run (4/56 nutrition fails); looked up 24 Continente prices (13 fails, budget €50.93 ✓); self-check (O6: 0/15 caught, 3 internal errors); limits log to 20; drafted NN4 differences.md |
 
-**Total so far:** 4:35 h (floor: 10 h)
+**Total so far:** 5:35 h (floor: 10 h)
 
 ## What went wrong / what I redid
 
@@ -33,6 +34,12 @@
 - **13:40, thinking can't be turned off.** I recorded "thinking: off" for NN4, but on
   Opus/Sonnet/Haiku 5.5 thinking is always on in claude.ai. Corrected results.md to the
   effort level instead.
+  - **14:05, two fails not attributable.** Monday dinner protein −10.8% and fat +10.2% both
+  involve the close chicken mapping (row 15 includes the back). Can't separate model error
+  from mapping error, so not logged as model errors.
+  - **15:00, differences.md had claims my data didn't support.** Said the salmon gap might be a
+  cooked portion (my truth is raw, Cod 876), stated "208 kcal is widely published" with no
+  source, and said smaller models recall less precisely (Haiku was closest on Q2). Fixed.
 
   ## Decisions
 - **13:50, ingredient mapping (run 1).** INSA has no exact rows for three ingredients:

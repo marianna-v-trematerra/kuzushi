@@ -49,3 +49,26 @@ Add a pytest test with these three meals, computed by hand. Allow
 Write a README with the one command to run the tests and this line:
 "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de
 Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026."
+
+
+### 2. Model-vs-truth comparison (2026-12-10)
+In white/, write compare.py that reads:
+- white/plan/ingredients.csv (day, meal, dish, ingredient, grams_per_portion, is_staple)
+- white/plan/meals.csv (day, meal, dish, hands_on_minutes, kcal_per_portion, protein_g, carbs_g, fat_g, cost_eur_per_portion)
+- white/plan/mapping.csv (ingredient, cod, insa_name, match, note)
+
+Match ingredients to mapping.csv after lowercasing and stripping spaces. Skip rows
+with match = negligible. If any ingredient is missing from mapping.csv, or has no
+cod and isn't negligible, stop with a clear error listing them; never skip silently.
+
+For each meal (day + meal), compute true kcal, protein, carbs and fat per portion
+with portion_nutrition from nutrition.py. Write white/plan/comparison.csv with, per
+meal: day, meal, dish, and for each nutrient: model value, true value,
+% difference ((model - true) / true × 100, signed), and pass/fail (pass if
+|% difference| <= 10). Also list which "close" mappings each meal used.
+
+Write white/plan/comparison_summary.md with: fail rate per nutrient (n failed / 14),
+the 5 largest differences, and the meals that used close mappings.
+
+Add tests: one that an ingredient missing from mapping.csv raises an error, and one
+that a small two-meal fixture gives the expected comparison values.

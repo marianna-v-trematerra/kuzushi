@@ -1,0 +1,10 @@
+1. Meals: 14 (need 14)
+2. Days x meals: {'Friday': 2, 'Monday': 2, 'Saturday': 2, 'Sunday': 2, 'Thursday': 2, 'Tuesday': 2, 'Wednesday': 2}
+3. Banned ingredients: none
+4. Pasta/rice meals: 4 (max 4): [['Tuesday', 'lunch'], ['Thursday', 'lunch'], ['Thursday', 'dinner'], ['Sunday', 'lunch']]
+5. Max hands-on minutes: 35 (max 60)
+6. Missing grams: 0
+7. Required columns present: True True
+8. Protein + vegetable in every meal (checked by eye, 2026-12-10): yes, all 14.
+9. Shopping list with weekly total: yes (€47.03).
+Note: banned-ingredient check searches banana|polvo|puré; a mashed dish under another name would be missed, so dish names were also read.

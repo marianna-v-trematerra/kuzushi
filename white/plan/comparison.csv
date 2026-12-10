@@ -1,0 +1,15 @@
+day,meal,dish,kcal_model,kcal_true,kcal_pct_diff,kcal_pass,protein_g_model,protein_g_true,protein_g_pct_diff,protein_g_pass,carbs_g_model,carbs_g_true,carbs_g_pct_diff,carbs_g_pass,fat_g_model,fat_g_true,fat_g_pct_diff,fat_g_pass,close_mappings
+Monday,lunch,Omelete de espinafres com batata cozida e salada de tomate,516,546.1,-5.5,pass,27,27.9,-3.1,pass,43,45.1,-4.7,pass,25,26.5,-5.6,pass,espinafres congelados -> Espinafres crus
+Monday,dinner,Pernas de frango assadas com batata e cenoura,747,750.6,-0.5,pass,41,46.0,-10.8,fail,56,55.4,+1.1,pass,40,36.3,+10.2,fail,"pernas de frango (carne com pele sem osso) -> Frango (1/4), perna com costa e pele, crua"
+Tuesday,lunch,Arroz de frango com ervilhas e cenoura,692,666.4,+3.8,pass,31,33.1,-6.3,pass,79,73.3,+7.8,pass,26,24.6,+5.6,pass,"pernas de frango (carne com pele sem osso) -> Frango (1/4), perna com costa e pele, crua"
+Tuesday,dinner,Estufado de lentilhas com espinafres e pão,643,636.9,+1.0,pass,32,32.2,-0.8,pass,92,87.4,+5.3,pass,13,13.4,-3.3,pass,espinafres congelados -> Espinafres crus
+Wednesday,lunch,Estufado de lentilhas com espinafres e pão (sobras),643,636.9,+1.0,pass,32,32.2,-0.8,pass,92,87.4,+5.3,pass,13,13.4,-3.3,pass,espinafres congelados -> Espinafres crus
+Wednesday,dinner,Pescada no forno com batata e brócolos,535,583.9,-8.4,pass,37,39.8,-7.1,pass,49,51.1,-4.2,pass,21,22.6,-7.1,pass,filetes de pescada congelados -> Pescada crua (valor médio); brócolos congelados -> Brócolos crus
+Thursday,lunch,Massa com atum e courgette em molho de tomate,541,556.9,-2.9,pass,30,33.0,-9.1,pass,75,72.1,+4.1,pass,13,13.6,-4.2,pass,massa -> Esparguete cru; atum ao natural (escorrido) -> Atum fresco cru
+Thursday,dinner,Chili de carne picada e feijão vermelho com arroz,768,743.3,+3.3,pass,37,40.0,-7.6,pass,80,75.3,+6.3,pass,31,29.4,+5.4,pass,carne picada mista -> Vaca para cozer ou estufar meio gorda crua
+Friday,lunch,Chili de carne picada e feijão vermelho com pão (sobras),739,732.4,+0.9,pass,39,42.1,-7.3,pass,69,66.5,+3.8,pass,32,30.9,+3.6,pass,carne picada mista -> Vaca para cozer ou estufar meio gorda crua
+Friday,dinner,Salada de grão-de-bico com atum e ovo,648,664.1,-2.4,pass,40,42.7,-6.3,pass,65,63.5,+2.4,pass,22,23.4,-6.0,pass,atum ao natural (escorrido) -> Atum fresco cru
+Saturday,lunch,Febras de porco grelhadas com batata e couve salteada,566,577.8,-2.0,pass,40,43.6,-8.2,pass,50,52.4,-4.6,pass,22,19.5,+12.7,fail,
+Saturday,dinner,Tortilha de batata e pimento com salada,608,626.5,-3.0,pass,26,26.6,-2.2,pass,46,46.0,+0.0,pass,35,35.9,-2.4,pass,
+Sunday,lunch,Frango estufado com ervilhas e arroz,813,778.4,+4.4,pass,43,45.6,-5.7,pass,77,69.5,+10.9,fail,35,32.6,+7.3,pass,"pernas de frango (carne com pele sem osso) -> Frango (1/4), perna com costa e pele, crua"
+Sunday,dinner,Sopa de grão-de-bico e couve com ovo escalfado,713,705.9,+1.0,pass,31,30.8,+0.8,pass,92,87.6,+5.0,pass,21,21.0,+0.0,pass,espinafres congelados -> Espinafres crus

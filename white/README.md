@@ -9,6 +9,15 @@ counted as 0.
 python nutrition.py 11:150 402:75 550:150 395:10 8:5
 ```
 
+`compare.py` checks the model's per-meal nutrition (`plan/meals.csv`) against
+INSA values computed from `plan/ingredients.csv` + `plan/mapping.csv`, and
+writes `plan/comparison.csv` and `plan/comparison_summary.md`:
+
+```
+cd white
+python compare.py
+```
+
 ## Run the tests
 
 From the repository root:
