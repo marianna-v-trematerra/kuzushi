@@ -18,6 +18,15 @@ cd white
 python compare.py
 ```
 
+`cost_compare.py` checks the model's cost per portion against real prices
+(`plan/price_map.csv`, non-staples only) and writes `plan/cost_comparison.csv`
+and `plan/cost_summary.md`:
+
+```
+cd white
+python cost_compare.py
+```
+
 ## Run the tests
 
 From the repository root:

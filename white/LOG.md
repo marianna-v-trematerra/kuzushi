@@ -9,8 +9,9 @@
 | 2026-12-10 | 12:45 | 14:00 | 1h15 | NN4: wrote 10 questions + true answers, fixed Q9/Q10, ran Opus/Sonnet/Haiku 5.5 + Sonnet rerun, marked results; ran planner brief 3× (Sonnet 5.5); mapped run-1 ingredients to INSA Cods |
 | 2026-12-10 | 14:25 | 15:25 | 1 | compare.py run (4/56 nutrition fails); looked up 24 Continente prices (13 fails, budget €50.93 ✓); self-check (O6: 0/15 caught, 3 internal errors); limits log to 20; drafted NN4 differences.md |
 | 2026-12-10 | 15:30 | 16:30 | 1 | O1 brief check (check_brief.py, all pass); wrote explanation.md (6 sections, ~650 words); recorded explanation + repeat-back |
+| 2026-12-10 | 16:30 | 17:55 | 1h25 | O4: price_map.csv (€/kg from Continente, 3 conversion assumptions); cost_compare.py: 2/14 portion fails (both tuna), weekly food €40.19 vs model €40.70, basket €50.93 within €60 |
 
-**Total so far:** 5:35 h (floor: 10 h)
+**Total so far:** 7:00 h (floor: 10 h)
 
 ## What went wrong / what I redid
 
@@ -48,5 +49,7 @@
   - minced beef+pork mix → 198 Vaca para cozer ou estufar meio gorda crua (beef as stand-in)
   - chicken legs, skin on, boneless → 15 Frango perna com costa e pele, crua (includes back)
   Any meal using these is checked for mapping error before blaming the model.
+  - **16:55, price conversions.** Eggs: €2.99/12 ÷ 55 g → 4.53 €/kg. Chicken legs: 2.99 €/kg with
+  bone ÷ 0.69 meat yield → 4.33 €/kg. Bread: site's 2.86 €/kg. Promo prices used as shown on 2026-12-10.
 
 ## What I still don't understand

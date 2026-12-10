@@ -72,3 +72,13 @@ the 5 largest differences, and the meals that used close mappings.
 
 Add tests: one that an ingredient missing from mapping.csv raises an error, and one
 that a small two-meal fixture gives the expected comparison values.
+
+### 3. Real cost per portion (2026-12-10)
+In white/, write cost_compare.py that reads white/plan/ingredients.csv, meals.csv and
+price_map.csv. For each meal, real cost per portion = sum over rows with is_staple = no
+of grams_per_portion / 1000 × eur_per_kg. If a non-staple ingredient is missing from
+price_map.csv, stop with an error listing it. Write white/plan/cost_comparison.csv:
+day, meal, dish, model cost, real cost, % difference ((model - real) / real × 100),
+pass if |%| <= 15. Write white/plan/cost_summary.md with the fail count out of 14,
+the sum of real portion costs × 2 vs the model's €40.70, and the budget verdict:
+real basket €50.93 vs €60. Add a test that a missing ingredient raises an error.
