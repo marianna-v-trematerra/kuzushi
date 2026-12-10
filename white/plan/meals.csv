@@ -1,0 +1,15 @@
+day,meal,dish,hands_on_minutes,kcal_per_portion,protein_g,carbs_g,fat_g,cost_eur_per_portion
+Monday,lunch,Omelete de espinafres com batata cozida e salada de tomate,25,516,27,43,25,1.46
+Monday,dinner,Pernas de frango assadas com batata e cenoura,20,747,41,56,40,1.46
+Tuesday,lunch,Arroz de frango com ervilhas e cenoura,25,692,31,79,26,0.99
+Tuesday,dinner,Estufado de lentilhas com espinafres e pão,25,643,32,92,13,0.89
+Wednesday,lunch,Estufado de lentilhas com espinafres e pão (sobras),5,643,32,92,13,0.89
+Wednesday,dinner,Pescada no forno com batata e brócolos,20,535,37,49,21,1.97
+Thursday,lunch,Massa com atum e courgette em molho de tomate,20,541,30,75,13,1.47
+Thursday,dinner,Chili de carne picada e feijão vermelho com arroz,30,768,37,80,31,1.60
+Friday,lunch,Chili de carne picada e feijão vermelho com pão (sobras),5,739,39,69,32,1.78
+Friday,dinner,Salada de grão-de-bico com atum e ovo,20,648,40,65,22,2.27
+Saturday,lunch,Febras de porco grelhadas com batata e couve salteada,25,566,40,50,22,1.30
+Saturday,dinner,Tortilha de batata e pimento com salada,35,608,26,46,35,1.50
+Sunday,lunch,Frango estufado com ervilhas e arroz,25,813,43,77,35,1.45
+Sunday,dinner,Sopa de grão-de-bico e couve com ovo escalfado,25,713,31,92,21,1.32

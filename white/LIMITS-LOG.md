@@ -1,0 +1,3 @@
+| # | Date | Model | Prompt | Model's claim | True value (source) | Why it was wrong |
+|---|---|---|---|---|---|---|
+| 1 | 2026-12-10 | Opus, Sonnet, Haiku 5.5 (same answer in 4 runs) | kcal in 100 g raw salmon | 208 kcal | 262 kcal (INSA Cod 876) | Not invented: the models gave the most common figure in their training data, likely a US table for leaner salmon. My question didn't say which salmon or which table, so the model silently chose a source other than mine. Same family, shared data, so all agreed. |

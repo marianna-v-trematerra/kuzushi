@@ -1,0 +1,38 @@
+ingredient,cod,insa_name,match,note
+alface,584,Alface,exact,
+alho,8,Alho cru,exact,
+arroz,402,Arroz agulha cru,exact,staple; dry weight
+atum ao natural (escorrido),811,Atum fresco cru,close,INSA has only tuna in OIL (814); water-packed is closer to raw tuna
+azeite,395,Azeite (4 marcas),exact,staple
+batata,585,Batata crua,exact,
+batata (em cubos),585,Batata crua,exact,same food as batata
+brócolos congelados,550,Brócolos crus,close,frozen ≈ raw
+carne picada mista,198,Vaca para cozer ou estufar meio gorda crua,close,no minced-meat entry; beef+pork mix approximated by medium-fat beef
+cebola,597,Cebola crua,exact,
+cenoura,600,Cenoura crua,exact,
+colorau,1197,Colorau,exact,
+cominhos,1900000045,Cominhos,exact,
+courgette,621,Curgete crua,exact,spelling differs
+couve lombarda,560,Couve-lombarda crua,exact,
+ervas secas (tomilho/alecrim),,,negligible,0.5 g; no entry
+ervilhas congeladas,573,"Ervilhas, grão, congeladas cruas",exact,
+espinafres congelados,608,Espinafres crus,close,frozen ≈ raw
+febras de porco (lombo),153,"Porco, lombo cru",exact,
+feijão vermelho cozido (escorrido),240002,"Feijão encarnado, seco, demolhado, cozido",exact,jarred = cooked
+filetes de pescada congelados,966,Pescada crua (valor médio),close,frozen fillet ≈ raw
+grão-de-bico cozido (escorrido),536,"Grão-de-bico, demolhado, cozido",exact,jarred = cooked
+lentilhas secas,537,"Lentilhas, secas, cruas",exact,dry weight
+louro,,,negligible,0.2 g; no entry
+manteiga,385,Manteiga com sal,exact,staple
+massa,417,Esparguete cru,close,generic dry pasta
+orégãos,1213,Orégão seco,exact,
+ovos,83,"Ovo de galinha inteiro, cru",exact,
+pepino,611,Pepino cru,exact,
+pernas de frango (carne com pele sem osso),15,"Frango (1/4), perna com costa e pele, crua",close,"includes back (costa); edible portion, so no bone"
+pimenta preta,1900000047,Pimenta preta,exact,
+pimento vermelho,612,Pimento cru,exact,
+pão (carcaça),429,Pão de trigo,exact,
+sal,,,negligible,0 kcal
+salsa seca,1226,Salsa seca,exact,
+tomate,615,Tomate cru,exact,
+tomate pelado,616,Tomate em conserva ao natural,exact,
