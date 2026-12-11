@@ -3,15 +3,16 @@
 ## Hours
 | Date | Start | End | Hours | What I did |
 |---|---|---|---|---|
-| 2026-12-10 | 09:00 | 10:00 | 1 | Charter interview with tutor; first idea dropped; charter signed by Jorge Rosa |
+| 2026-12-10 | 08:00 | 10:00 | 2 | Charter interview with tutor; first idea dropped; charter signed by Jorge Rosa |
 | 2026-12-10 | 10:00 | 11:00 | 1 | Wrote BRIEF.md with tutor: €60 budget (staples excluded), 1 h hands-on max, ≤4 pasta/rice meals, dislikes, CSV output format; committed |
 | 2026-12-10 | 11:10 | 12:30 | 1h20 | Picked 3 test meals, computed them by hand from INSA table; agent wrote nutrition.py + test_nutrition.py; 4/4 tests pass (commit <hash>) |
 | 2026-12-10 | 12:45 | 14:00 | 1h15 | NN4: wrote 10 questions + true answers, fixed Q9/Q10, ran Opus/Sonnet/Haiku 5.5 + Sonnet rerun, marked results; ran planner brief 3× (Sonnet 5.5); mapped run-1 ingredients to INSA Cods |
 | 2026-12-10 | 14:25 | 15:25 | 1 | compare.py run (4/56 nutrition fails); looked up 24 Continente prices (13 fails, budget €50.93 ✓); self-check (O6: 0/15 caught, 3 internal errors); limits log to 20; drafted NN4 differences.md |
 | 2026-12-10 | 15:30 | 16:30 | 1 | O1 brief check (check_brief.py, all pass); wrote explanation.md (6 sections, ~650 words); recorded explanation + repeat-back |
-| 2026-12-10 | 16:30 | 17:55 | 1h25 | O4: price_map.csv (€/kg from Continente, 3 conversion assumptions); cost_compare.py: 2/14 portion fails (both tuna), weekly food €40.19 vs model €40.70, basket €50.93 within €60 |
+| 2026-12-10 | 16:30 | 18:55 | 2h25 | O4: price_map.csv (€/kg from Continente, 3 conversion assumptions); cost_compare.py: 2/14 portion fails (both tuna), weekly food €40.19 vs model €40.70, basket €50.93 within €60 |
+| 2026-12-11 | 09:00 | 10:20 | 1h20 | O5: runs_comparison.md (3 runs: 1 dish in common, basket €47–55, same dish name = 3 recipes); wrote why-paragraph; spot-checked run 2 |
 
-**Total so far:** 7:00 h (floor: 10 h)
+**Total so far:** 10:20 h (floor: 10 h)
 
 ## What went wrong / what I redid
 
